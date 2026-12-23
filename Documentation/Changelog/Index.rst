@@ -9,6 +9,13 @@ All notable changes to this project will be documented in this file.
 [Unreleased]
 ^^^^^^^^^^^^
 
+[4.1.0] - 2026-12-23
+^^^^^^^^^^^^^^^^^^^^
+
+**Added**
+
+- Add latest b13/container dependency
+
 [4.0.0] - 2026-06-30
 ^^^^^^^^^^^^^^^^^^^^
 
